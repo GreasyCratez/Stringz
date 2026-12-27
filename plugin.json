@@ -1,0 +1,46 @@
+{
+  "name": "Stringz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Stgz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "STRINGZ",
+  "knobs": [
+    {
+      "parameter": 5,
+      "label": "Voice"
+    },
+    {
+      "parameter": 2,
+      "label": "Effect"
+    },
+    {
+      "parameter": 1,
+      "label": "Dry"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 3,
+      "label": "Ctrl 1"
+    },
+    {
+      "parameter": 4,
+      "label": "Ctrl 2"
+    },
+    {
+      "parameter": 9,
+      "label": "Attack"
+    }
+  ],
+  "file32": "VST/stringz-arm32.so",
+  "file64": "VST/stringz-arm64.so",
+  "description": "Polyphonic string ensemble and string-synthesizer effect for standalone MPCs: nine voices spanning orchestral strings, 80s poly pads, vintage PCM strings, optical-disc warble, phased string ensemble, resonant synth strings and three infinite-sustain Freeze voices (auto or manual latch). Dry and Effect mix, voice-adaptive Ctrl 1 and Ctrl 2, bypass, plus Tone, Ensemble, Attack, Space, Spread, Hold and a BENT circuit-bending page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
